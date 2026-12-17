@@ -1,0 +1,13 @@
+# Experiment methodology · local V1
+
+[Generator](../backend/robotking/experiments/study.py) · [Archive builder](../backend/archive.py) · [Input manifest](../evidence/phase03_04/experiments/manifest.json)
+
+The question is how coordination and energy-aware search affect conflict-free completion, travel, waiting and estimated consumption. The comparison uses a fixed assignment per case. It does not estimate causal effects outside the synthetic model.
+
+1. Seed a local Python random generator with 17. Begin with lanes, cross, swap and blocked from the original JSON. Append 100 generated jobs on six rotating layout families covering separated lanes, crossings, aisles, one central bottleneck, congestion and limited charge. Endpoints are sampled without replacement within each group. Limited cases start at 20%, 30% or 40% of the configured percentage. All three strategies receive identical jobs, settings and charge in each case.
+2. Measure planning including reservation creation using the monotonic high-resolution counter. Exclude independent checks, diagnostics, network and rendering. For the four original fixtures, additionally warm once then rotate strategy order over 21 repeated timing rounds. Per-fixture manifest files contain timing distributions. The expanded dataset has one timing per proposal. No wall-clock timeout was used. Horizon exhaustion is a logical failure. Timeout count is zero by design.
+3. Missing paths give null aggregate metrics. Complete conflicting or depleted proposals retain diagnostic values. A successful task needs sufficient energy and no incident conflict. Fleet success needs all three valid arrivals. Rate denominator includes every attempted case. Summarize efficiency only on successful fleets, conflicts and tasks on complete proposals, runtime on all attempts.
+4. Use signed A2 minus A1 differences only where both succeeded. Report median, range, mean and interquartile range with linear interpolation. Distinguish the disconnected negative control in interpretation. Repetition checks determinism, without increasing independent sample count.
+5. Compare sorted compact JSON SHA-256 after excluding runtime. Settings use floats for capacity and initial percentage. The archive includes full paths, headings, battery traces, events and failures. The browser export and independent CSV verifier compare all 312 runs.
+
+The operational extension adds energy feasibility to the original Phase 01 success criterion. The sensitivity test changes turn cost to zero and verifies an actual route change. All results are educational. No controller, hardware or general planner superiority claim follows.

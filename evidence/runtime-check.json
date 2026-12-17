@@ -1,0 +1,42 @@
+{
+  "browser": "158.0.8127.109",
+  "shots": [
+    {
+      "chapter": "1",
+      "name": "01-arrival.png",
+      "progress": 0.06
+    },
+    {
+      "chapter": "2",
+      "name": "02-genesis.png",
+      "progress": 0.195
+    },
+    {
+      "chapter": "3",
+      "name": "03-anatomy.png",
+      "progress": 0.345
+    },
+    {
+      "chapter": "4",
+      "name": "04-motion.png",
+      "progress": 0.495
+    },
+    {
+      "chapter": "5",
+      "name": "05-warehouse.png",
+      "progress": 0.6499999999999999
+    },
+    {
+      "chapter": "6",
+      "name": "06-research.png",
+      "progress": 0.8049999999999999
+    },
+    {
+      "chapter": "7",
+      "name": "07-command.png",
+      "progress": 0.94
+    }
+  ],
+  "apiConfigStatus": 200,
+  "errors": []
+}
