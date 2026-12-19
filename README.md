@@ -2,7 +2,11 @@
 
 **A cinematic, interactive robotics simulation by Prince Kumar**
 
-![Genesis Chamber, captured in Chrome on the running project](evidence/screenshots/02-genesis.png)
+[![Four original screenshots from the ROBOTKING chapter tour](evidence/chapter-preview.gif)](#evidence-gallery)
+
+*This four-frame loop uses genuine Chrome stills, not a continuous recording.*
+
+**[Project case study](docs/CASE_STUDY.md) · [All seven captures](#evidence-gallery) · [Local launch](#run-locally-on-windows) · [Verification](#verification)**
 
 **Python · FastAPI · React · TypeScript · Three.js · GSAP**
 Academic software prototype. No hardware control or industrial deployment.
