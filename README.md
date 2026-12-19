@@ -4,7 +4,7 @@
 
 [![Four original screenshots from the ROBOTKING chapter tour](evidence/chapter-preview.gif)](#evidence-gallery)
 
-*This four-frame loop uses genuine Chrome stills, not a continuous recording.*
+*This four-frame loop uses genuine Chrome stills, not a continuous recording.* [Play the 9.6-second MP4 montage](evidence/chapter-preview.mp4).
 
 **[Project case study](docs/CASE_STUDY.md) · [All seven captures](#evidence-gallery) · [Local launch](#run-locally-on-windows) · [Verification](#verification)**
 
